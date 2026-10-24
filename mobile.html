@@ -32,7 +32,7 @@ async function assertPermission(){
 }
 try{
   await assertPermission();
-  const response=await fetch('index.html?v=20260915-1',{cache:'no-store'});
+  const response=await fetch('index.html?v=20260915-1',{cache:'default'});
   if(!response.ok)throw new Error('Could not load Purchase Payment History source.');
   let html=await response.text();
   html=html.replaceAll('bb_purchase_payments','bb_purchase_payment_history_mobile');
